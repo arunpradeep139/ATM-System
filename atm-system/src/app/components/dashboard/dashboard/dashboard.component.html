@@ -1,0 +1,29 @@
+<div class="dashboard-container">
+  <div class="dashboard-card">
+    <h2 class="title">Welcome, {{auth.currentUser}}</h2>
+    <p class="balance">💰 Balance: {{balance | currency:'USD'}}</p>
+
+    <div class="form-group">
+      <label for="amount">Amount</label>
+      <input [(ngModel)]="amount" type="number" id="amount" placeholder="Enter amount" />
+    </div>
+
+    <div class="actions">
+      <button class="btn deposit" (click)="deposit()">Deposit</button>
+      <button class="btn withdraw" (click)="withdraw()">Withdraw</button>
+    </div>
+
+    <div class="form-group">
+      <label for="target">Transfer To</label>
+      <input [(ngModel)]="target" id="target" placeholder="Target User" />
+    </div>
+
+    <div class="actions">
+      <button class="btn transfer" (click)="transfer()">Transfer</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn logout" (click)="logout()">Logout</button>
+    </div>
+  </div>
+</div>

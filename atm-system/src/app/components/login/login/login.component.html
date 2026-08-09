@@ -1,0 +1,12 @@
+<div class="login-container">
+  <div class="login-card">
+    <h2 class="title">ATM Login</h2>
+    <form>
+      <div class="form-group">
+        <label for="username">Enter Username</label>
+        <input [(ngModel)]="username" name="username" id="username" placeholder="Username" />
+      </div>
+      <button class="btn-login" (click)="login()">Login</button>
+    </form>
+  </div>
+</div>
